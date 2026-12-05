@@ -6,9 +6,18 @@ dist/
 wheels/
 *.egg-info
 
-# Virtual environments
+# Virtual environments and secrets
 .venv
 .env
 
-# Databases
-chroma_db
+# Jupyter
+.ipynb_checkpoints/
+
+# Vector store (rebuilt by 02-rag/tp2_part1_indexing.ipynb)
+chroma_db/
+
+# MCP server logs (TP4, Windows only)
+mcp_server_stderr.log
+
+# OS / editor
+.DS_Store
