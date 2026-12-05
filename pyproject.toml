@@ -1,17 +1,42 @@
 [project]
 name = "agentic-ai"
 version = "0.1.0"
-description = "Add your description here"
+description = "Agentic AI coursework: ReAct agents, RAG with RAGAS evaluation, CrewAI multi-agent systems and LangGraph with human-in-the-loop and MCP, on local LLMs (Ollama)."
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "chromadb>=1.5.9",
+    "crewai>=1.15.41",
+    "datasets>=5.2.0",
     "langchain>=1.4.5",
+    "langchain-chroma>=1.1.0",
+    "langchain-classic>=1.1.0",
+    "langchain-community==0.4.1",
     "langchain-core>=1.6.10",
+    "langchain-experimental==0.4.1",
+    "langchain-mcp-adapters>=0.3.2",
     "langchain-ollama>=1.1.0",
+    "langchain-text-splitters>=1.2.0",
+    "langgraph>=1.2.15",
     "langsmith>=0.14.8",
+    "matplotlib>=3.11.2",
+    "mcp>=1.30.0",
+    "numpy>=2.5.5",
     "ollama>=0.6.3",
-    "pip>=26.2.1",
-    "pydantic>=2.14.1",
+    "pandas>=3.1.2",
+    "pydantic>=2.12",
+    "pypdf>=7.2.0",
     "python-dotenv>=1.2.4",
+    "ragas>=0.4.4",
+    "rank-bm25>=0.2.2",
     "requests>=2.34.2",
+    "scikit-learn>=1.9.1",
+    "umap-learn>=0.6.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
+    "nbclient>=0.11.0",
 ]
